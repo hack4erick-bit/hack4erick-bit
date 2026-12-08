@@ -1,10 +1,10 @@
 ## My languages
 
-```mermaid
-pie showData
-    title THE LAST SOUL - code in bytes
-    "CSS" : 21991
-    "JavaScript" : 4888
-    "HTML" : 1669
-    "Python" : 186
-```
+| Language | Usage | Share |
+|---|---|---|
+| CSS | 🟪🟪🟪🟪🟪🟪🟪🟪 | 76.5% |
+| JavaScript | 🟨🟨 | 17.0% |
+| HTML | 🟧 | 5.8% |
+| Python | 🟦 | 0.6% |
+
+*Based on THE LAST SOUL project, 8 December 2026*
