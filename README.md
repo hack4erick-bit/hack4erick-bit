@@ -1,3 +1,10 @@
 ## My languages
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hack4erick-bit&langs_count=8)
+```mermaid
+pie showData
+    title THE LAST SOUL - code in bytes
+    "CSS" : 21991
+    "JavaScript" : 4888
+    "HTML" : 1669
+    "Python" : 186
+```
